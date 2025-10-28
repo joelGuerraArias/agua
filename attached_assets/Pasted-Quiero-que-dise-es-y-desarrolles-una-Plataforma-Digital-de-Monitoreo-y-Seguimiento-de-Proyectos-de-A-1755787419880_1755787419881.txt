@@ -1,0 +1,121 @@
+Quiero que diseñes y desarrolles una Plataforma Digital de Monitoreo y Seguimiento de Proyectos de Agua en República Dominicana, bajo el modelo SaaS, con las siguientes características:
+
+1. Estructura de Proyectos
+
+Cada prestadora de servicios (CORAASAN, INAPA, CORAAVEGA, etc.) maneja múltiples proyectos relacionados con la calidad de agua.
+
+Cada proyecto debe incluir:
+
+Nombre
+
+Creador
+
+Fecha de creación (implícita)
+
+Descripción con objetivos
+
+Administrador asignado
+
+Usuarios designados por el administrador
+
+Presupuesto asignado
+
+Sistema de gastos (cada gasto resta del presupuesto total).
+
+2. Roles y Permisos
+
+Súper Administrador: acceso global a toda la plataforma, gestión de usuarios y configuraciones.
+
+Administrador de Organización: gestiona todos los proyectos de su entidad.
+
+Administrador de Proyecto: gestiona permisos, indicadores y datos de su proyecto.
+
+Validador de Datos: aprueba/rechaza información cargada.
+
+Editor Avanzado: edita datos y reportes.
+
+Colaborador: puede cargar datos y documentos.
+
+Solo Lectura: visualiza información sin editar.
+
+3. Tableros y Vistas
+
+Vista del Usuario: al iniciar sesión, ve su tablero con los proyectos activos donde participa.
+
+Vista del Administrador Global: acceso al panel general con todos los proyectos activos.
+
+Vista de Ejecución del Proyecto: debe mostrar en tiempo real:
+
+Indicadores
+
+Avances
+
+Gastos
+
+Responsables de cada área
+
+4. Gestión de Indicadores
+
+Cada proyecto tendrá indicadores configurables después de su creación.
+
+Los indicadores deben contemplar diferentes niveles según los documentos de referencia:
+
+Indicadores Vinculados a Desembolsos (IVD)
+
+Resultados Vinculados a Desembolsos (RVD)
+
+Indicadores de resultados, productos y actividades
+
+Se debe incluir un módulo de carga, validación y visto bueno de evidencias asociadas a los indicadores.
+
+5. Timekeeper y Cronogramas
+
+Cada proyecto tendrá un timekeeper: fecha de inicio, fecha de conclusión y duración estimada (en días o meses).
+
+Visualización en formato línea de tiempo / calendario Gantt, para seguimiento de fases y avances.
+
+Gestión de tareas operativas inspirada en Microsoft Planner, Monday o Notion.
+
+6. Presupuesto y Ejecución Financiera
+
+Registro de presupuesto inicial de cada proyecto.
+
+Sistema de gastos con reportes automáticos de ejecución financiera.
+
+Vinculación de ejecución presupuestaria con el avance de indicadores y actividades.
+
+7. Funcionalidades Clave
+
+Gestión de documentos de referencia (PDF, Word, Excel).
+
+Integración con matrices de marco lógico, planes operativos anuales (POA) y presupuestos.
+
+Reportería consolidada en distintos niveles:
+
+Proyecto
+
+Organización
+
+Programa nacional (APS / Banco Mundial).
+
+Espacios diferenciados para:
+
+Programa por Resultados (IVD, RVD).
+
+Financiamiento de Proyectos de Inversión (IPF).
+
+Resultados intermedios.
+
+Plan de acción del programa.
+
+8. Requisitos Técnicos
+
+Plataforma web responsiva.
+
+Sistema de autenticación con niveles de acceso.
+
+Base de datos estructurada para proyectos, indicadores, gastos y documentos.
+
+Exportación de datos a Excel y PDF.
+
+Cumplimiento con estándares de accesibilidad WCAG 2.1.

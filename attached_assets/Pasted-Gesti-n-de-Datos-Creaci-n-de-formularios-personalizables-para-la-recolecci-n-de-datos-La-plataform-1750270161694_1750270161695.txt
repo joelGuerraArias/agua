@@ -1,0 +1,138 @@
+Gestión de Datos
+Creación de formularios personalizables para la recolección de datos
+La plataforma debe permitir a los usuarios diseñar formularios a medida, sin requerir
+programación, con campos configurables como texto, números, fechas, opciones
+múltiples, listas desplegables, geolocalización, entre otros. Esta funcionalidad es clave
+para adaptar los formularios a diferentes indicadores, fuentes de información y niveles
+de desagregación. Ejemplo: Un formulario para registrar la cantidad de hogares
+conectados al servicio de agua por municipio, con posibilidad de registrar la ubicación
+exacta vía GPS.
+Capacidad para manejar datos geoespaciales y visualización en mapas
+Se valorará que la herramienta permita integrar datos geográficos (como coordenadas,
+polígonos o capas SIG) y representarlos visualmente a través de mapas interactivos. Esto \
+es especialmente útil para seguimiento territorial de proyectos, distribución geográfica (J
+de servicios, o análisis de cobertura. Ejemplo: Visualizar en un mapa los puntos donde
+se instalaron nuevas conexiones de agua o identificar zonas sin cobertura.
+Funcionalidad de validación y limpieza de datos
+La plataforma debe contar con mecanismos que aseguren la calidad de los datos
+ingresados antes de ser procesados. Esto incluye reglas de validación automática (por
+ejemplo; valores dentro de un rango permitido, campos obligatorios, consistencia entre
+campos) y herramientas de revisión para identificar duplicados o errores comunes.
+Ejemplo: Si un usuario registra que hay 10,000 conexiones en una comunidad de 2,000
+hogares, el sistema debe advertir una posible inconsistencia.
+Capacidad para manejar múltiples proyectos y programas con diferentes
+indicadores
+El sistema deberá permitir la gestión paralela de más de un proyecto o programa, cada
+uno con su propio conjunto de indicadores, metas, unidades ejecutoras y cronogramas.
+Ejemplo: Monitorear simultáneamente los resultados de la parte del IPF MEPYD e IPF
+INDRHI, pero con espacios de trabajo diferenciados.
+2. Análisis y Reportes
+Tableros interactivos con visualización en tiempo real
+El sistema debe contar con tableros de visualización configurables por el usuario, que
+muestren gráficos y métricas claves actualizadas al instante conforme se ingresan nuevos
+datos. Estos dashboards deben permitir filtros por período, ubicación, prestadora, entre
+otros. Ejemplo: Ver el avance de conexiones nuevas en 2024 por cada prestadora,
+actualizado al cierre del trimestre.
+Pág. 6 de 19
+ft
+RF.PÚRLICA DOMfNICANA
+ECONOMÍA, PLANIFICACIÓN
+Y DESARROLLO
+En caso de no contar con esta funcionalidad, se valorará que la plataforma se pueda
+conectar o exportar datos fácilmente a herramientas especializadas de análisis visual
+como Power BI o Tableau, facilitando informes ejecutivos más avanzados.
+Capacidad de análisis comparativo de indicadores
+La plataforma deberá ofrecer funcionalidades que permitan comparar valores de un
+mismo indicador entre diferentes períodos, ubicaciones o prestadoras.
+Ejemplo: Comparar la eficiencia en la reducción de Agua No Facturada entre
+CORAASAN e INAFA durante el último semestre.
+Generación de reportes automáticos y exportación en formatos PDF y Excel
+Debe ofrecer la posibilidad de generar informes automáticos de manera periódica
+(semanal, mensual, anual), con posibilidad de descarga en formatos como .pdf para
+lectura y .xlsx para análisis más detallado. Ejemplo: Reporte trimestral de avance de
+cumplimiento de Indicadores Vinculados al Desembolso (IVDs).
+3. Monitoreo y Evaluación
+Gestión del Marco Lógico y del Marco de Resultados
+La plataforma debe contar con funcionalidades que permitan estructurar de manera
+jerárquica los distintos niveles del Marco de Resultados y construir la matriz del Marco
+Lógico y del del programa y/o proyecto. Esto incluye la capacidad de definir y organizar
+los objetivos de desarrollo, los resultados esperados, los productos o entregables, y las
+actividades asociadas, en una secuencia lógica y coherente.
+Gestión de indicadores de desempeño
+Debe facilitar la gestión de indicadores de desempeño para cada nivel y la gestión de los
+IVDs y RVDs del PforR, así como el registro de sus líneas base, metas y medios de
+verificación. Esta funcionalidad es fundamental para alinear la planificación con el
+monitoreo y la evaluación, asegurando una gestión orientada a resultados y permitiendo
+hacer seguimiento del progreso y los logros en cada etapa del ciclo del proyecto.
+4. Seguridad y Control de Acceso
+Gestión de usuarios con distintos niveles de permisos
+El sistema debe permitir definir roles de usuario con distintos niveles de acceso (lectura,
+edición, administrador), con posibilidad de asignar permisos por módulo, indicador o
+ubicación.
+Ejemplo: Un técnico de CORAAVEGA solo puede ingresar datos de su zona, mientras
+que un administrador nacional puede visualizar y editar todo.
+Autenticación multifactor (MEA) y cifrado de datos
+La plataforma debe incorporar, preferiblemente, autenticación multifactor (ej. contraseña
++ código SMS o aplicación de autenticación) y utilizar protocolos de cifrado como
+Https/TLS para proteger los datos en tránsito y en almacenamiento (reposo),
+Pág. 7 de 19
+t
+íím
+REPÚBLICA DOMINICANA
+ECONOMÍA, PLANIFICACIÓN
+Y DESARROLLO
+garantizando la seguridadde la información. Ejemplo: Para acceder, un usuario deberá
+ingresar su clave y un código enviado a su móvil.
+Registro de auditoría de cambios en los datos
+El sistema debe mantener un historial detallado de todos los cambios realizados (quién
+los hizo, cuándo y qué modificó), permitiendo la trazabilidad y auditoría del proceso de
+recolección y análisis. Ejemplo: Poder verificar si se alteró una cifra de conexiones
+después del cierre del periodo de reporte.
+5. Usabílídad y Accesibilidad
+Interfaz intuitiva y de fácil navegación
+La herramienta debe tener un diseño centrado en el usuario, con menús claros, iconos
+comprensibles y navegación fluida, evitando barreras técnicas para usuarios no
+especializados.
+\Diseño responsivo para dispositivos móviles y tablets A"
+La plataforma debe adaptarse automáticamente al tamaño de la pantalla de distintos
+dispositivos (computadoras, celulares, tablets), sin perder funcionalidad.
+Disponibilidad obligatoria en español
+La interfaz debe estar disponible en español.
+Cumplimiento con estándares de accesibilidad web (WCAG 2.1)
+La plataforma debe cumplir con los criterios de accesibilidad establecidos por la Web
+Content Accessibility Guidelines (WCAG 2.1), como la navegación por teclado,
+contraste adecuado y etiquetas para lectores de pantalla.
+6. Requisitos Operacionales
+Disponibilidad del servicio en la nube con 99.5% de uptime
+El sistema debe estar alojado en servidores de alta disponibilidad en la nube (como AWS,
+Azure o Google Cloud), garantizando un tiempo de operación del 99.5% mensual.
+Software probado en gestión pública y gestión de proyectos de desarrollo y
+cooperación
+Se requiere que el software tenga historial de uso exitoso en contextos de cooperación
+internacional, proyectos con fmanciamiento extemo o programas gubernamentales.
+Soporte técnico continuo con atención prioritaria en incidentes críticos
+El proveedor debe ofrecer soporte técnico continuo, con canales de atención
+diferenciados según el nivel de urgencia, y garantizar atención inmediata para
+intermpciones graves del servicio.
+Capacitación inicial y documentación técnica
+Se debe ofrecer capacitación presencial o virtual al personal que administrará la
+plataforma, así como manuales técnicos, guías de usuario y materiales de
+autoaprendizaje.
+Pág. 8 de 19
+fi
+Ííá^
+REPÚBLICA DOMINICANA
+economía, planificación
+Y DESARROLLO
+7. Integración y Personalización
+Importación/exportación en formatos abiertos (XLSX, CSV)
+El sistema debe permitir cargar y descargar datos en formatos ampliamente utilizados
+como Excel (.xlsx) o archivos separados por coma (.csv).
+Compatibilidad con herramientas de recolección como KoboToolbox, Google
+Sheets o Excel
+Preferiblemente, el sistema debe poder importar directamente datos recolectados en
+campo con herramientas comunes como KoboToolbox, o conectarse con hojas de cálculo
+colaborativas como Google Sheets.
+Estas especificaciones técnicas serán evaluadas según la rúbrica en el Anexo 1 del
+presente documento.
+E. Propiedad intelectual ylicénciamiento

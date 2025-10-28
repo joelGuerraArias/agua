@@ -1,0 +1,116 @@
+101The source list for the Content Security Policy directive 'default-src' contains an invalid source: ''unsafe-dynamic''. It will be ignored.Understand this error
+101The Content-Security-Policy directive 'default-src' contains 'report-uri' as a source expression. Did you want to add it as a directive and forget a semicolon?Understand this error
+101The source list for Content Security Policy directive 'default-src' contains a source with an invalid path: '/api/4509669501698048/security/?sentry_key=7eb3d90eb4660416caf507087367e67e'. The query component, including the '?', will be ignored.Understand this error
+stallwart.build.js:1 stallwart: failed ping 1
+/~:1 The source list for the Content Security Policy directive 'default-src' contains an invalid source: ''unsafe-dynamic''. It will be ignored.Understand this error
+/~:1 The Content-Security-Policy directive 'default-src' contains 'report-uri' as a source expression. Did you want to add it as a directive and forget a semicolon?Understand this error
+/~:1 The source list for Content Security Policy directive 'default-src' contains a source with an invalid path: '/api/4509669501698048/security/?sentry_key=7eb3d90eb4660416caf507087367e67e'. The query component, including the '?', will be ignored.Understand this error
+_app-fc14f1c3cbc28537.js:28 
+      /////////////////////
+   ///////////////////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////        Curious and driven?
+  ///////////////@@@@@@@///////        Work with us!
+  ///////////////@@@@@@@///////
+  ///////////////@@@@@@@///////        https://join.replit.com/hack.with.us
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@#//////////////
+   ///////////////////////////
+      /////////////////////
+      
+_app-fc14f1c3cbc28537.js:28 [LaunchDarkly] LaunchDarkly client initialized
+planydesa2:1 Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner.
+42Error while parsing the 'sandbox' attribute: 'allow-downloads-without-user-activation' is an invalid sandbox flag.Understand this error
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'ambient-light-sensor'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'battery'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'execution-while-not-rendered'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'execution-while-out-of-viewport'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'layout-animations'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'legacy-image-formats'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'navigation-override'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'oversized-images'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'publickey-credentials'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'speaker-selection'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'unoptimized-images'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'unsized-media'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Unrecognized feature: 'pointer-lock'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Allow attribute will take precedence over 'allowfullscreen'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+framework-1619f60ffc35a6ff.js:1 Allow attribute will take precedence over 'allowpaymentrequest'.
+_ @ framework-1619f60ffc35a6ff.js:1Understand this warning
+cf.js?config=%257B%2522projectId%2522%253A%252268c9ad4d4cddb58cf3a1f93d%2522%252C%2522startTime%2522%253A1760787293755%252C%2522timeoutMs%2522%253A1000%252C%2522currentUrl%2522%253A%2522https%253A%252F%252Freplit.com%252F%7E%2522%252C%2522trackingOnly%2522%253Atrue%257D:10 Uncaught (in promise) Error: Timeout waiting for command after 3600000ms for:
+e=>!("treatmentApplied"!==e.subscribe||!e.callback)Understand this error
+2chrome-extension://d…kb/content-all.js:1 Uncaught (in promise) Error: Could not establish connection. Receiving end does not exist.
+    at y (content-all.js:1:56614)Understand this error
+stallwart.build.js:1 stallwart: failed ping 1
+_app-fc14f1c3cbc28537.js:28 [Coframe] Mutation callback infinite loop protection triggered, disconnecting mutation observer Object
+(anonymous) @ _app-fc14f1c3cbc28537.js:28Understand this error
+chrome-extension://d…kb/content-all.js:1 Uncaught (in promise) Error: Could not establish connection. Receiving end does not exist.
+    at y (content-all.js:1:56614)Understand this error
+stallwart.build.js:1 stallwart: failed ping 1
+chrome-extension://d…kb/content-all.js:1 Uncaught (in promise) Error: Could not establish connection. Receiving end does not exist.
+    at y (content-all.js:1:56614)Understand this error
+ingest.app.coframe.com/ingest/v2/batched_events/68c9ad4d4cddb58cf3a1f93d/:1  Failed to load resource: the server responded with a status of 502 ()Understand this error
+stallwart.build.js:1 stallwart: failed ping 1
+stallwart.build.js:1 stallwart: failed ping 2
+chrome-extension://d…kb/content-all.js:1 Uncaught (in promise) Error: Could not establish connection. Receiving end does not exist.
+    at y (content-all.js:1:56614)Understand this error
+ingest.app.coframe.com/ingest/v2/batched_events/68c9ad4d4cddb58cf3a1f93d/:1  Failed to load resource: the server responded with a status of 502 ()Understand this error
+ingest.app.coframe.com/ingest/v2/batched_events/68c9ad4d4cddb58cf3a1f93d/:1  Failed to load resource: the server responded with a status of 502 ()Understand this error
+2content-all.js:1 Uncaught (in promise) Error: Could not establish connection. Receiving end does not exist.
+    at y (content-all.js:1:56614)Understand this error
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'ambient-light-sensor'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'battery'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'execution-while-not-rendered'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'execution-while-out-of-viewport'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'layout-animations'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'legacy-image-formats'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'navigation-override'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'oversized-images'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'publickey-credentials'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'speaker-selection'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'unoptimized-images'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Unrecognized feature: 'unsized-media'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Allow attribute will take precedence over 'allowfullscreen'.Understand this warning
+workspace_iframe.html?initialPath=%2Findicators-tree&id=%3Ar300%3A:32 Allow attribute will take precedence over 'allowpaymentrequest'.Understand this warning
+injected.js:27 Warning: Connect(Droppable): Support for defaultProps will be removed from memo components in a future major release. Use JavaScript default parameters instead.
+    at Provider (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/react-beautiful-dnd.js?v=fbeb0a1c:964:20)
+    at App (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/react-beautiful-dnd.js?v=fbeb0a1c:7507:25)
+    at ErrorBoundary2 (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/react-beautiful-dnd.js?v=fbeb0a1c:2004:35)
+    at DragDropContext (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/react-beautiful-dnd.js?v=fbeb0a1c:7627:19)
+    at main
+    at IndicatorsTree (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/src/pages/indicators-tree.tsx:67:31)
+    at Route (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=fbeb0a1c:323:16)
+    at Switch (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=fbeb0a1c:379:17)
+    at main
+    at div
+    at AppRouter (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/src/App.tsx?v=lkHTqbFOpUyuYV04mw62b:54:22)
+    at ProjectProvider (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/src/contexts/ProjectContext.tsx:20:35)
+    at ActiveProjectProvider (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/src/contexts/ActiveProjectContext.tsx:20:41)
+    at ServiceProviderProvider (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/src/contexts/ServiceProviderContext.tsx:29:43)
+    at Provider (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-OXZDJRWN.js?v=fbeb0a1c:38:15)
+    at TooltipProvider (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=fbeb0a1c:65:5)
+    at QueryClientProvider (https://d19e560f-e6b9-451d-8363-3c64dd8c10bb-00-3a7xn2yqf8381.janeway.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=fbeb0a1c:2805:3)
+    at App
+(anonymous) @ injected.js:27Understand this error
+injected.js:27 Obteniendo enunciados para indicador 21...
+injected.js:27 Respuesta de statements: Response
+injected.js:27 Tipo de statements: object false
+injected.js:27 Importando indicador ENCUESTA_AGUA_VILLA__4719 con 0 enunciados
+injected.js:27 Indicador principal creado en árbol: undefined
+injected.js:27 ⚠️ Importación completa: 1 indicador principal (sin enunciados)

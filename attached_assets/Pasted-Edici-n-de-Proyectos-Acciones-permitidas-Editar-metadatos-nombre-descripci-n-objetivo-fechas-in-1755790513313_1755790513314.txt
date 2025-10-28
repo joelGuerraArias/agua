@@ -1,0 +1,109 @@
+Edición de Proyectos
+Acciones permitidas
+
+Editar metadatos: nombre, descripción/objetivo, fechas (inicio/fin), presupuesto, administrador y usuarios.
+
+Agregar/gestionar indicadores:
+
+Crear indicadores nuevos (manuales o por carga CSV).
+
+Editar nombre, meta, unidad, frecuencia, responsable.
+
+Ver avance (valor actual vs. meta) y % de cumplimiento.
+
+Cargar CSV para actualizar indicadores de forma masiva.
+
+Registrar gastos (impactan el indicador “Gasto” y el presupuesto restante).
+
+Flujo de edición
+
+Al hacer clic en “Editar” se abre el proyecto con pestañas:
+
+General (metadatos).
+
+Indicadores (lista y creación).
+
+Finanzas (presupuesto, gastos).
+
+Importar CSV (actualización de indicadores).
+
+Indicadores base (siempre presentes)
+
+Gasto
+
+Fuente: módulo de gastos del proyecto.
+
+Cálculos:
+
+Gasto ejecutado = Σ(gastos.monto).
+
+Presupuesto restante = presupuesto_inicial − gasto_ejecutado.
+
+% ejecución financiera = (gasto_ejecutado / presupuesto_inicial) × 100.
+
+Vista: tarjetas/tabla con ejecutado, restante y %.
+
+Fecha actual (Timekeeper)
+
+Objetivo: comparar tiempo transcurrido vs. duración planificada.
+
+Cálculo:
+
+% tiempo transcurrido = ((hoy − fecha_inicio) / (fecha_fin − fecha_inicio)) × 100.
+(limitar entre 0 y 100).
+
+Vista: línea de tiempo / Gantt con hoy, inicio y fin.
+
+Importación CSV (actualizar indicadores)
+
+Ubicación: pestaña Importar CSV del proyecto.
+
+Acción: seleccionar archivo y procesar; vista previa + confirmación.
+
+Formato mínimo esperado (cabeceras):
+
+indicator_key (ID o slug del indicador a actualizar)
+
+date (YYYY-MM-DD)
+
+value (numérico o texto según el indicador)
+
+notes (opcional)
+
+Validaciones:
+
+indicator_key existente en el proyecto.
+
+Tipos de datos válidos según indicador.
+
+Fechas dentro del rango del proyecto (advertir si no).
+
+Comportamiento:
+
+Actualiza valores actuales y el % de avance de cada indicador.
+
+Registra bitácora de importación (quién, cuándo, cantidad de filas).
+
+API sugerida (opcional)
+
+Editar proyecto: PATCH /projects/{id}
+
+Crear indicador: POST /projects/{id}/indicators
+
+Actualizar indicador: PATCH /projects/{id}/indicators/{indicatorId}
+
+Importar CSV indicadores: POST /projects/{id}/indicators/import
+
+Registrar gasto: POST /projects/{id}/expenses
+
+Criterios de aceptación
+
+Puedo editar un proyecto existente y guardar cambios.
+
+Puedo crear indicadores, ver su avance y responsables.
+
+Puedo subir un CSV y ver los indicadores actualizados.
+
+El indicador Gasto refleja ejecutado, restante y %.
+
+El indicador Fecha actual refleja % de tiempo transcurrido y se ve en el Gantt.

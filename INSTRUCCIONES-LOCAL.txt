@@ -1,0 +1,175 @@
+==========================================
+  EJECUTAR LA APP EN LOCAL - PASO A PASO
+==========================================
+
+REQUISITOS:
+- Node.js 18+ instalado
+- Conexión a internet
+
+==========================================
+OPCIÓN 1: SETUP AUTOMÁTICO (RECOMENDADO)
+==========================================
+
+1. Doble click en: setup-local.bat
+   (Te guiará por todos los pasos)
+
+2. Cuando termine, ejecutar: start-dev.bat
+   (Inicia el servidor)
+
+3. Abrir navegador en: http://localhost:5000
+
+==========================================
+OPCIÓN 2: SETUP MANUAL
+==========================================
+
+Paso 1: Instalar dependencias
+---------------------------------
+npm install
+
+
+Paso 2: Crear archivo .env
+---------------------------------
+Copiar y pegar esto en un archivo llamado .env:
+
+NODE_ENV=development
+PORT=5000
+SESSION_SECRET=dev-secret-only-for-local-testing
+DATABASE_URL=postgresql://localhost:5432/mepyd_dev
+
+
+Paso 3: Configurar base de datos
+---------------------------------
+OPCIÓN A - Neon (GRATIS, SIN INSTALAR):
+  1. Ir a: https://neon.tech
+  2. Sign up (gratis)
+  3. Create Project → "mepyd-dev"
+  4. Copiar "Connection string"
+  5. Pegar en .env → DATABASE_URL
+
+OPCIÓN B - PostgreSQL Local:
+  1. Instalar PostgreSQL
+  2. Crear DB: createdb mepyd_dev
+  3. Ya está en .env
+
+
+Paso 4: Ejecutar migraciones
+---------------------------------
+npm run db:push
+
+
+Paso 5: Iniciar servidor
+---------------------------------
+npm run dev
+
+
+Paso 6: Abrir en navegador
+---------------------------------
+http://localhost:5000
+
+==========================================
+¿QUÉ FUNCIONA SIN CLAVES OPCIONALES?
+==========================================
+
+✅ FUNCIONA TODO LO PRINCIPAL:
+  - Login y registro
+  - Proyectos de agua
+  - Indicadores IVD/RVD
+  - Gastos y presupuestos
+  - Cronogramas
+  - Mensajería
+  - Mapas básicos
+  - Reportes
+
+❌ NO FUNCIONA (necesita claves):
+  - Chatbot IA (necesita OpenAI)
+  - Emails (necesita Resend)
+  - Mapas Mapbox (usa OpenStreetMap)
+
+==========================================
+SOLUCIÓN DE PROBLEMAS
+==========================================
+
+Error: "Cannot find module"
+----------------------------
+npm install
+
+
+Error: "DATABASE_URL not defined"
+----------------------------
+1. Verifica que existe archivo .env
+2. Abre .env y verifica DATABASE_URL
+
+
+Error: "Cannot connect to database"
+----------------------------
+1. Usa Neon (más fácil): https://neon.tech
+2. Copia connection string a .env
+
+
+Puerto 5000 ocupado:
+----------------------------
+1. Buscar proceso: netstat -ano | findstr :5000
+2. Matar proceso: taskkill /PID <numero> /F
+3. O cambiar puerto en .env: PORT=3000
+
+
+App en blanco:
+----------------------------
+1. Limpia: del /Q node_modules dist
+2. Reinstala: npm install
+3. Reinicia: npm run dev
+
+==========================================
+USUARIOS DE PRUEBA
+==========================================
+
+Al ejecutar por primera vez:
+1. Selecciona prestadora (ej: CORAASAN)
+2. Regístrate con cualquier email
+3. Automáticamente eres admin
+
+Prestadoras disponibles:
+- CORAASAN
+- INAPA
+- INDHRI
+- CORAAVEGA
+- COAAROM
+
+==========================================
+ACTIVAR FUNCIONES OPCIONALES
+==========================================
+
+Para Chatbot IA:
+----------------------------
+1. Obtener clave: https://platform.openai.com
+2. Agregar a .env:
+   OPENAI_API_KEY=sk-proj-tu-clave
+3. Reiniciar: npm run dev
+
+
+Para Emails:
+----------------------------
+1. Crear cuenta: https://resend.com
+2. Agregar a .env:
+   RESEND_API_KEY=re_tu-clave
+   EMAIL_FROM=dev@ejemplo.com
+3. Reiniciar: npm run dev
+
+
+Para Mapbox:
+----------------------------
+1. Crear cuenta: https://mapbox.com
+2. Agregar a .env:
+   MAPBOX_ACCESS_TOKEN=pk.tu-token
+   VITE_MAPBOX_ACCESS_TOKEN=pk.tu-token
+3. Reiniciar: npm run dev
+
+==========================================
+AYUDA
+==========================================
+
+Ver este archivo: START_LOCAL.md
+O consulta README.md
+
+==========================================
+

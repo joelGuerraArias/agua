@@ -1,0 +1,131 @@
+{
+  "type": "FeatureCollection",
+  "name": "proyectos_calidad_agua_higuey",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HIG-001",
+        "nombre": "Monitoreo Río Duey",
+        "provincia": "La Altagracia",
+        "municipio": "Salvaleón de Higüey",
+        "localidad": "Centro de Higüey / Río Duey",
+        "fuente_hidrica": "Río (superficial)",
+        "actividades": ["Muestreo puntual", "Perfil de pH", "OD", "Coliformes"],
+        "frecuencia_muestreo": "Mensual",
+        "parametros_clave": ["pH","Turbidez","Conductividad","OD","Coliformes totales/E. coli"],
+        "estado": "en_ejecución",
+        "ultima_muestra": "2025-10-01",
+        "nota": "Coordenadas aproximadas para inicio de campaña.",
+        "marker-color": "#2E86C1",
+        "marker-symbol": "water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-68.7083, 18.6156]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HIG-002",
+        "nombre": "PTAR Comunitaria Piloto - La Otra Banda",
+        "provincia": "La Altagracia",
+        "municipio": "Salvaleón de Higüey",
+        "localidad": "La Otra Banda",
+        "fuente_hidrica": "Efluente tratado",
+        "actividades": ["Control de efluente", "SST", "DQO/DBO", "Coliformes"],
+        "frecuencia_muestreo": "Mensual",
+        "parametros_clave": ["SST","DBO","DQO","pH","Coliformes"],
+        "estado": "en_ejecución",
+        "ultima_muestra": "2025-10-01",
+        "nota": "Sitio de control de descarga.",
+        "marker-color": "#1ABC9C",
+        "marker-symbol": "wastewater"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-68.6760, 18.6200]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HIG-003",
+        "nombre": "Reserva Laguna Bávaro",
+        "provincia": "La Altagracia",
+        "municipio": "Verón–Punta Cana",
+        "localidad": "Área de la laguna",
+        "fuente_hidrica": "Laguna (superficial)",
+        "actividades": ["Muestreo en orilla", "Secchi", "Nutrientes"],
+        "frecuencia_muestreo": "Mensual",
+        "parametros_clave": ["Transparencia","Nitratos","Fosfatos","Clorofila-a","pH"],
+        "estado": "en_ejecución",
+        "ultima_muestra": "2025-10-02",
+        "nota": "Punto de referencia en orilla accesible.",
+        "marker-color": "#2874A6",
+        "marker-symbol": "lake"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-68.4100, 18.6700]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HIG-004",
+        "nombre": "Pozo Comunitario El Cedro - Nisibón",
+        "provincia": "La Altagracia",
+        "municipio": "Nisibón",
+        "localidad": "El Cedro",
+        "fuente_hidrica": "Pozo (subterránea)",
+        "actividades": ["Bacteriológico", "Fisicoquímico básico", "Metales traza (screening)"],
+        "frecuencia_muestreo": "Trimestral",
+        "parametros_clave": ["Coliformes/E. coli","Nitratos","Dureza","Cloruros","Hierro/Manganeso"],
+        "estado": "en_ejecución",
+        "ultima_muestra": "2025-09-15",
+        "nota": "Coordenada de referencia del poblado.",
+        "marker-color": "#16A085",
+        "marker-symbol": "well"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-68.6000, 18.7700]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HIG-005",
+        "nombre": "Desembocadura Río Yuma - Boca de Yuma",
+        "provincia": "La Altagracia",
+        "municipio": "San Rafael del Yuma",
+        "localidad": "Boca de Yuma",
+        "fuente_hidrica": "Estuario (mixto)",
+        "actividades": ["Salinidad", "OD", "Coliformes", "Turbidez"],
+        "frecuencia_muestreo": "Mensual",
+        "parametros_clave": ["Salinidad","OD","Turbidez","Coliformes","Temperatura"],
+        "estado": "en_ejecución",
+        "ultima_muestra": "2025-10-03",
+        "nota": "Transición río-mar para evaluar intrusión salina.",
+        "marker-color": "#34495E",
+        "marker-symbol": "harbor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-68.6110, 18.3600]
+      }
+    }
+  ],
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "metadata": {
+    "autor": "Propuesta inicial",
+    "fecha_generacion": "2025-10-06",
+    "licencia": "CC-BY 4.0",
+    "observaciones": "Ajustar coordenadas en campo si es necesario."
+  }
+}
