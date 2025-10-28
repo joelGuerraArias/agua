@@ -47,6 +47,7 @@ export default function FormBuilder() {
       waterProjectId: number;
       fields: FormField[];
     }) => {
+      console.log("Creating form with data:", formData);
       return await apiRequest("POST", "/api/forms", {
         ...formData,
         fields: formData.fields,
@@ -62,10 +63,12 @@ export default function FormBuilder() {
       // Reset form
       resetForm();
     },
-    onError: (error) => {
+    onError: (error: Error) => {
+      console.error("Error creating form:", error);
+      const errorMessage = error.message || "No se pudo crear el formulario. Inténtalo de nuevo.";
       toast({
-        title: "Error",
-        description: "No se pudo crear el formulario. Inténtalo de nuevo.",
+        title: "Error al crear formulario",
+        description: errorMessage,
         variant: "destructive",
       });
     },
@@ -79,6 +82,7 @@ export default function FormBuilder() {
       waterProjectId: number;
       fields: FormField[];
     }) => {
+      console.log("Updating form with data:", formData);
       return await apiRequest("PUT", `/api/forms/${formData.id}`, {
         name: formData.name,
         description: formData.description,
@@ -95,10 +99,12 @@ export default function FormBuilder() {
       });
       resetForm();
     },
-    onError: (error) => {
+    onError: (error: Error) => {
+      console.error("Error updating form:", error);
+      const errorMessage = error.message || "No se pudo actualizar el formulario. Inténtalo de nuevo.";
       toast({
-        title: "Error",
-        description: "No se pudo actualizar el formulario. Inténtalo de nuevo.",
+        title: "Error al actualizar formulario",
+        description: errorMessage,
         variant: "destructive",
       });
     },
@@ -106,6 +112,7 @@ export default function FormBuilder() {
 
   const deleteFormMutation = useMutation({
     mutationFn: async (formId: string) => {
+      console.log("Deleting form:", formId);
       return await apiRequest("DELETE", `/api/forms/${formId}`);
     },
     onSuccess: () => {
@@ -116,10 +123,12 @@ export default function FormBuilder() {
         description: "El formulario se ha eliminado exitosamente.",
       });
     },
-    onError: (error) => {
+    onError: (error: Error) => {
+      console.error("Error deleting form:", error);
+      const errorMessage = error.message || "No se pudo eliminar el formulario. Inténtalo de nuevo.";
       toast({
-        title: "Error",
-        description: "No se pudo eliminar el formulario. Inténtalo de nuevo.",
+        title: "Error al eliminar formulario",
+        description: errorMessage,
         variant: "destructive",
       });
     },
