@@ -7,6 +7,7 @@ import coraasanLogo from "@assets/CORAASAN_1760803234206.jpg";
 import coraavegaLogo from "@assets/CORAAVEGA_1760803234207.png";
 import inapaLogo from "@assets/INAPA_1760803234208.png";
 import indhriLogo from "@assets/INDRHI_1760803234212.png";
+import coaaromLogo from "@assets/COAAROM_1760803234209.png";
 import programaLogo from "@assets/Logo Programa Transparente-01_1760803452290.png";
 import bancoMundialLogo from "@assets/Banco Mundial_1760803487858.webp";
 
@@ -61,6 +62,16 @@ const serviceProviders: ServiceProvider[] = [
     color: 'text-purple-700',
     bgColor: 'bg-purple-50',
     borderColor: 'border-purple-200 hover:border-purple-300'
+  },
+  {
+    id: 'coaarom',
+    name: 'COAAROM',
+    fullName: 'Corporación del Acueducto y Alcantarillado de Moca',
+    description: 'Prestación de servicios de agua potable y saneamiento en Moca',
+    logo: coaaromLogo,
+    color: 'text-red-700',
+    bgColor: 'bg-red-50',
+    borderColor: 'border-red-200 hover:border-red-300'
   }
 ];
 

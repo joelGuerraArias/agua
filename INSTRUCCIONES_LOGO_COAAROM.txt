@@ -1,0 +1,40 @@
+========================================
+   INSTRUCCIONES: AGREGAR LOGO COAAROM
+========================================
+
+PASO 1: GUARDAR EL LOGO
+------------------------
+1. Toma el logo de COAAROM que enviaste (la imagen con los puntos azules y texto "COAAROM - El agua de nuestra gente")
+
+2. Guárdalo con este nombre EXACTO:
+   COAAROM_1760803234209.png
+
+3. Colócalo en esta carpeta:
+   C:\Users\Administrador\Desktop\software\plan\planydesa3-main\planydesa3-main\attached_assets\
+
+PASO 2: VERIFICAR
+-----------------
+La carpeta attached_assets debe tener estos logos:
+- CORAASAN_1760803234206.jpg ✅
+- CORAAVEGA_1760803234207.png ✅
+- INAPA_1760803234208.png ✅
+- COAAROM_1760803234209.png ← ESTE ES EL NUEVO
+- INDRHI_1760803234212.png ✅
+
+PASO 3: RESULTADO
+-----------------
+Una vez colocado el logo, cuando ejecutes:
+   npm run dev
+
+La pantalla de selección de prestadoras mostrará 5 opciones:
+1. CORAASAN
+2. INAPA
+3. CORAAVEGA
+4. INDHRI
+5. COAAROM ← NUEVO!
+
+========================================
+NOTA: El código ya está actualizado y listo.
+Solo falta el archivo de imagen física.
+========================================
+
