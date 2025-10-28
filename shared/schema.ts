@@ -471,6 +471,7 @@ export const insertFormSchema = createInsertSchema(forms).omit({
   id: true,
   createdAt: true,
   updatedAt: true,
+  projectId: true, // Omit legacy projectId field
 });
 
 export const insertFormSubmissionSchema = createInsertSchema(formSubmissions).omit({
