@@ -29,13 +29,13 @@ export async function apiRequest(
       if (activeProjectId) {
         const parsedProjectId = parseInt(activeProjectId);
         
-        // For geojson_layers and maps, use waterProjectId
-        if (url.includes('/geojson-layers') || url.includes('/maps')) {
+        // For geojson_layers, maps, and forms, use waterProjectId
+        if (url.includes('/geojson-layers') || url.includes('/maps') || url.includes('/forms')) {
           if (!(requestData as any).waterProjectId) {
             (requestData as any).waterProjectId = parsedProjectId;
           }
-        } 
-        // For forms and indicators, use projectId
+        }
+        // For indicators and other entities, use projectId
         else if (!(requestData as any).projectId) {
           (requestData as any).projectId = parsedProjectId;
         }
